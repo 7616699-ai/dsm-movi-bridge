@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "DSM Movi Bridge",
+  "version": "0.2.0",
+  "description": "Play files from Synology DSM File Station with the separately installed MoviPlayer.",
+  "minimum_chrome_version": "106",
+  "permissions": ["storage", "scripting"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "options_ui": {"page": "options.html", "open_in_tab": true},
+  "action": {"default_title": "DSM Movi Bridge"}
+}
