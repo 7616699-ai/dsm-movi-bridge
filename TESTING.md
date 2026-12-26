@@ -17,9 +17,20 @@ real browser or perform live NAS requests.
 - The user confirmed successful File Station playback on DS220+ and DS425+.
 - The user confirmed that settings and playback survived a Brave restart.
 
-The user confirmed basic playback, not a separately recorded result for each
-codec, control or permission-revocation case. The remaining checklist is for
-future detailed and independent acceptance testing.
+The maintainer confirmed basic playback, not a separately recorded result for each
+codec, control or permission-revocation case.
+
+## Independent community test (2026-12-22)
+
+- Reported environment: DS920+, DSM 7.4.1-90080 Update 2, Windows 11,
+  Google Chrome, trusted HTTPS using the tester's own domain.
+- File Station > Open with > Video Player: basic playback confirmed.
+- An MKV that generated an audio error when DSM Movi Bridge was disabled
+  played correctly with the bridge enabled.
+- Exact Chrome and MoviPlayer versions, codecs and individual control tests
+  were not reported.
+
+The remaining checklist is for detailed acceptance testing.
 
 ## Manual acceptance
 

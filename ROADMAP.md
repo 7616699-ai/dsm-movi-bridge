@@ -7,8 +7,8 @@
 - [x] Automated tests.
 - [x] Basic playback from DS220+ and DS425+ in Brave on Ubuntu.
 - [x] Settings and playback persistence after browser restart.
-- [ ] Independent test on DS920+ (DSM 7.4.1-90080 Update 2,
-      Windows 11, Chrome, trusted HTTPS).
+- [x] Independent basic playback test on DS920+ (reported environment:
+      DSM 7.4.1-90080 Update 2, Windows 11, Chrome, trusted HTTPS).
 - [ ] Additional browser, codec, subtitle and permission-lifecycle tests.
 
 ## Future research - shared-link playback for guests

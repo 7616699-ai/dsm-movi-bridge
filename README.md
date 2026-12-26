@@ -13,7 +13,7 @@ File Station API using the existing authenticated DSM browser session.
 
 - Synology DSM with File Station and its built-in Video Player menu.
 - Brave or another Chromium-based desktop browser supporting Manifest V3
-  (Chromium 106+). Compatibility outside Brave has not yet been verified.
+  (Chromium 106+). Basic playback has been verified in Brave and Google Chrome.
 - A **trusted HTTPS** DSM connection, with a valid certificate. Do not disable
   certificate checks or browser security.
 - [MoviPlayer](https://chromewebstore.google.com/detail/movi-player/ckleeigcopjnpehkjokijokjegknfgej),
@@ -23,8 +23,23 @@ The original bridge (0.1.0) was tested on DS220+ and DS425+, DSM 7.4.1,
 Brave on Ubuntu, with H.264 and HEVC. On December 22, 2026, the original user
 confirmed that 0.2.0 plays videos from both NAS devices and that both configured
 addresses and playback survive a Brave restart. All 12 automated tests pass.
-More detailed browser and permission-revocation testing is still pending.
-DS920+ and other NAS models are candidates, not certified compatible.
+
+## Confirmed compatibility
+
+| NAS | DSM | Operating system | Browser | Basic playback |
+| --- | --- | --- | --- | --- |
+| DS220+ | 7.4.1 | Ubuntu | Brave | Confirmed by maintainer |
+| DS425+ | 7.4.1 | Ubuntu | Brave | Confirmed by maintainer |
+| DS920+ | 7.4.1-90080 Update 2 | Windows 11 | Chrome | Confirmed by independent community tester |
+
+On December 22, 2026, an independent tester reported successful playback on
+DS920+ via **File Station > Open with > Video Player**. An MKV file that
+produced an audio error with the bridge disabled played correctly with it
+enabled.
+
+These results confirm basic playback in the reported environments, not
+every codec, player control, browser or permission-revocation scenario.
+Other NAS models remain unverified. See [TESTING.md](TESTING.md).
 
 ## Install
 
